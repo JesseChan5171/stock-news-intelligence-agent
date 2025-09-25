@@ -1,0 +1,23 @@
+# Core Dependencies
+streamlit>=1.32.0
+python-dotenv>=1.0.0
+
+# IBM Watsonx and LangChain
+langchain>=0.1.0
+langchain-community>=0.1.0
+langchain-ibm>=0.1.0
+
+# Search and Web Tools
+ddgs>=5.3.0
+
+# Stock Market Data
+yfinance>=0.2.28
+
+# Data Processing and Visualization
+pandas>=2.1.0
+numpy>=1.24.0
+plotly>=5.17.0
+
+# Additional Utilities
+typing-extensions>=4.7.0
+pydantic>=2.0.0
